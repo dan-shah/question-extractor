@@ -16,7 +16,7 @@ A Python package for extracting and deduplicating customer questions from text d
 ## Installation
 
 ```bash
-pip install question-extractor
+pip install customer-question-extractor
 ```
 
 Or install from source:

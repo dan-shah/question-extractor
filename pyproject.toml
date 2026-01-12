@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "question-extractor"
+name = "customer-question-extractor"
 version = "0.1.0"
 description = "Extract and deduplicate customer questions from text data"
 readme = "README.md"
