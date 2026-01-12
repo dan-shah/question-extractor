@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"
 authors = [
-    { name = "Your Name", email = "your.email@example.com" }
+    { name = "Dan Shah" }
 ]
 keywords = ["nlp", "questions", "deduplication", "clustering", "call-center"]
 classifiers = [
@@ -45,6 +45,11 @@ dev = [
     "pytest-cov>=4.0",
     "ruff>=0.1",
 ]
+
+[project.urls]
+Homepage = "https://github.com/dan-shah/question-extractor"
+Repository = "https://github.com/dan-shah/question-extractor"
+Issues = "https://github.com/dan-shah/question-extractor/issues"
 
 [project.scripts]
 question-extractor = "question_extractor.cli:app"

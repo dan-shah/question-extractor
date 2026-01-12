@@ -22,7 +22,7 @@ pip install question-extractor
 Or install from source:
 
 ```bash
-git clone https://github.com/yourusername/question-extractor.git
+git clone https://github.com/dan-shah/question-extractor.git
 cd question-extractor
 pip install -e ".[dev]"
 ```
